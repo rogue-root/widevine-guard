@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Widevine Guard</string>
+    <string name="tile_label">Widevine</string>
+    <string name="accessibility_service_label">Widevine Guard CIT Assistant</string>
+    <string name="accessibility_service_description">Optional one-shot helper that only activates for 20 seconds when you tap Guided Auto-Fix inside Widevine Guard. Navigates Xiaomi CIT / Security Certificates menus to update the Widevine L1 certificate, then stops automatically.</string>
+</resources>
